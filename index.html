@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saniya Banu BK | Data Analyst</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1020;
+      color: #f5f3ff;
+      line-height: 1.7;
+    }
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #292440;
+    }
+    .logo { color: #a78bfa; font-weight: bold; font-size: 21px; }
+    nav a {
+      color: #ddd6fe;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+    .hero {
+      min-height: 75vh;
+      padding: 100px 8%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: radial-gradient(circle at 80% 30%, #35205e 0, #0b1020 45%);
+    }
+    .hero p { color: #c4b5fd; }
+    h1 { font-size: clamp(38px, 7vw, 68px); line-height: 1.15; margin: 18px 0; }
+    h1 span, h2 { color: #a78bfa; }
+    .intro { max-width: 650px; color: #cbd5e1; }
+    .btn {
+      display: inline-block; margin-top: 25px; padding: 12px 23px;
+      background: #7c3aed; color: white; text-decoration: none;
+      border-radius: 8px; width: fit-content;
+    }
+    section { padding: 65px 8%; }
+    h2 { font-size: 30px; margin-bottom: 22px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+    .card {
+      background: #17172b; border: 1px solid #342b50;
+      border-radius: 13px; padding: 22px;
+    }
+    .card h3 { margin-bottom: 10px; color: #ddd6fe; }
+    .card p { color: #cbd5e1; }
+    .skills { color: #ddd6fe; }
+    footer {
+      padding: 30px 8%; text-align: center;
+      border-top: 1px solid #292440; color: #94a3b8;
+    }
+    @media (max-width: 600px) {
+      header { flex-direction: column; gap: 12px; }
+      nav a { margin: 0 7px; }
+      .hero { min-height: 65vh; padding-top: 70px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">SANIYA.</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <p>HELLO, WELCOME TO MY PORTFOLIO</p>
+  <h1>I'm Saniya Banu BK.<br><span>Aspiring Data Analyst.</span></h1>
+  <p class="intro">
+    A BCA graduate passionate about turning raw data into
+    meaningful insights through analysis and visualization.
+    I enjoy learning, exploring data and solving problems.
+  </p>
+  <a class="btn" href="#projects">Explore My Projects</a>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a BCA graduate with an interest in Data Analytics.
+    I am building my skills in data cleaning, analysis,
+    visualization and business intelligence through hands-on projects.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="cards">
+    <div class="card"><h3>Data Analytics</h3><p class="skills">Excel · SQL · Python</p></div>
+    <div class="card"><h3>Visualization</h3><p class="skills">Power BI · Data Visualization</p></div>
+    <div class="card"><h3>Professional Skills</h3><p class="skills">Communication · Problem Solving · Teamwork</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Featured Projects</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Airbnb Market Analysis</h3>
+      <p>Power BI capstone project exploring listings, room types, pricing and market insights.</p>
+    </div>
+    <div class="card">
+      <h3>Zomato Data Analysis</h3>
+      <p>Data cleaning, exploratory analysis and visualization using Python.</p>
+    </div>
+    <div class="card">
+      <h3>Retail Sales Dashboard</h3>
+      <p>Sales performance analysis and business insights through Power BI.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Let's Connect</h2>
+  <p>I'm open to learning opportunities and entry-level Data Analyst roles.</p>
+  <p style="margin-top:15px;">Connect with me on LinkedIn and GitHub.</p>
+  <!-- Add your actual LinkedIn, GitHub and email links here later -->
+</section>
+
+<footer>
+  © 2026 Saniya Banu BK | Data Analyst Portfolio
+</footer>
+
+</body>
+</html>
