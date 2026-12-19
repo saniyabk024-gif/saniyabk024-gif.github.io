@@ -63,6 +63,39 @@
       nav a { margin: 0 7px; }
       .hero { min-height: 65vh; padding-top: 70px; }
     }
+    
+.hero {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.profile-photo {
+  width: 260px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 25px;
+  border: 3px solid #a78bfa;
+  box-shadow: 0 0 30px #7c3aed55;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+  }
+
+  .profile-photo {
+    width: 190px;
+    height: 220px;
+  }
+}
+
   </style>
 </head>
 <body>
@@ -78,14 +111,24 @@
 </header>
 
 <div class="hero">
-  <p>HELLO, WELCOME TO MY PORTFOLIO</p>
-  <h1>I'm Saniya Banu BK.<br><span>Aspiring Data Analyst.</span></h1>
-  <p class="intro">
-    A BCA graduate passionate about turning raw data into
-    meaningful insights through analysis and visualization.
-    I enjoy learning, exploring data and solving problems.
-  </p>
-  <a class="btn" href="#projects">Explore My Projects</a>
+  <div class="hero-content">
+    <p>HELLO, WELCOME TO MY PORTFOLIO</p>
+
+    <h1>
+      I'm Saniya Banu BK.<br>
+      <span>Aspiring Data Analyst.</span>
+    </h1>
+
+    <p class="intro">
+      A BCA graduate passionate about turning raw data
+      into meaningful insights through analysis and visualization.
+    </p>
+
+    <a class="btn" href="#projects">Explore My Projects</a>
+  </div>
+
+  <img src="profile.png" alt="Saniya Banu BK"
+       class="profile-photo">
 </div>
 
 <section id="about">
